@@ -1,6 +1,6 @@
 # Welcome to the NCEPLIBS-external wiki!
 
-Please see the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/README.md) for a general overview. The following sections provide instructions for how to set up systems using macOS or Linux in order to compile NCEPLIBS-external, NCEPLIBS and the UFS applications that require those libraries.
+Please see the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external) for a general overview. The following sections provide instructions for how to set up systems using macOS or Linux in order to compile NCEPLIBS-external, NCEPLIBS and the UFS applications that require those libraries.
 
 ## Warning
 
