@@ -27,14 +27,14 @@ open /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10
 
 (2) Create directories
 sudo su
-mkdir /usr/local/gnu
-chown YOUR_USERNAME:YOUR_GROUPNAME /usr/local/gnu
+mkdir /usr/local/ufs-release-v1
+chown YOUR_USERNAME:YOUR_GROUPNAME /usr/local/ufs-release-v1
 exit
-cd /usr/local/gnu
+cd /usr/local/ufs-release-v1
 mkdir src
 
-export PATH=/usr/local/gnu/bin:$PATH
-export LD_LIBRARY_PATH=/usr/local/gnu/lib:$LD_LIBRARY_PATH
+### NEEDED? TRY WITHOUT ... export PATH=/usr/local/gnu/bin:$PATH
+### NEEDED? TRY WITHOUT ... export LD_LIBRARY_PATH=/usr/local/gnu/lib:$LD_LIBRARY_PATH
 
 (3) Install gcc-9.2.0/gfortran-9.2.0
 
@@ -53,12 +53,12 @@ brew install wget
 brew install cmake
 
 (6) Install OpenMPI-4.0.2 jusing the same compilers that will be used for the model and the libraries
-/usr/local/gnu/src
+cd /usr/local/ufs-release-v1/src
 wget https://download.open-mpi.org/release/open-mpi/v4.0/openmpi-4.0.2.tar.gz
 tar -xf openmpi-4.0.2.tar.gz
 cd openmpi-4.0.2
 ./configure \
---prefix=/usr/local/gnu 2>&1 | tee log.config
+--prefix=/usr/local/ufs-release-v1 2>&1 | tee log.config
 make 2>&1 | tee log.make
 make check 2>&1 | tee log.check
 make install 2>&1 | tee log.install
@@ -68,7 +68,7 @@ brew install --build-from-source openmpi
 
 
 (7) Install missing external libraries
-cd /usr/local/gnu/src
+cd /usr/local/ufs-release-v1/src
 # DH* TEMPORARY FOR DEVELOPMENT/TESTING
 # currently this is still the master branch
 #git clone --recursive https://github.com/NOAA-EMC/NCEPLIBS-external
@@ -76,19 +76,19 @@ git clone -b esmf_make_remove_curl_add_wgrib2 --recursive https://github.com/cli
 # *DH
 cd NCEPLIBS-external
 mkdir build && cd build
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local/gnu .. 2>&1 | tee log.cmake
+cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ufs-release-v1 .. 2>&1 | tee log.cmake
 make -j 8 2>&1 | tee log.make
 # no make install needed
 
 (8) NCEPLIBS
-cd /usr/local/gnu/src
+cd /usr/local/ufs-release-v1
 # DH* TEMPORARY FOR DEVELOPMENT/TESTING
 #git clone -b release/public-v1 --recursive https://github.com/NOAA-EMC/NCEPLIBS
 git clone -b cmake_create_shell_script --recursive https://github.com/climbfuji/NCEPLIBS-1 NCEPLIBS
 cd NCEPLIBS
 mkdir build
 cd build
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local/gnu -DEXTERNAL_LIBS_DIR=/usr/local/gnu .. 2>&1 | tee log.cmake
+cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ufs-release-v1 -DEXTERNAL_LIBS_DIR=/usr/local/ufs-release-v1 .. 2>&1 | tee log.cmake
 make -j 8 2>&1 | tee log.make
 make install 2>&1 | tee log.install
 ```
