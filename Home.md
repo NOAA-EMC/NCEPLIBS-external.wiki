@@ -12,19 +12,16 @@ Supported systems are macOS and Linux using the open-source GNU compilers (or a 
 
 Note that Windows systems and other compilers (e.g. PGI) are not supported at this time.
 
-### macOS Mojave 10.14.6
-
-The following instructions were tested on a clean macOS system:
-
-To be continued ...
-
-### macOS Catalina ??.??.? using gcc+gfortran
+### macOS Mojave or Catalina ??.??.? using gcc+gfortran
 
 The following instructions were tested on a clean macOS system. Homebrew is used to install the GNU (gcc+gfortran) compilers. The MPI library is compiled manually with these compilers. Note that the `export` statements are required for the subsequent steps, as well as for building NCEPLIBS-external, NCEPLIBS and UFS applications.
 
 ```
 (1) Install homebrew
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+(1a) Mojave only: Install SDK headers
+open /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg
 
 (2) Create directories
 sudo su
@@ -63,6 +60,10 @@ cd openmpi-4.0.2
 make 2>&1 | tee log.make
 make check 2>&1 | tee log.check
 make install 2>&1 | tee log.install
+
+This can be simplified:
+brew install --build-from-source openmpi
+
 
 (7) Install missing external libraries
 cd /usr/local/gnu/src
