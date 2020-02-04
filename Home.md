@@ -17,3 +17,75 @@ Note that Windows systems and other compilers (e.g. PGI) are not supported at th
 The following instructions were tested on a clean macOS system:
 
 To be continued ...
+
+### macOS Catalina ??.??.? using gcc+gfortran
+
+The following instructions were tested on a clean macOS system. Homebrew is used to install the GNU (gcc+gfortran) compilers. The MPI library is compiled manually with these compilers. Note that the `export` statements are required for the subsequent steps, as well as for building NCEPLIBS-external, NCEPLIBS and UFS applications.
+
+```
+(1) Install homebrew
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+(2) Create directories
+sudo su
+mkdir /usr/local/gnu
+chown YOUR_USERNAME:YOUR_GROUPNAME /usr/local/gnu
+exit
+cd /usr/local/gnu
+mkdir src
+
+export PATH=/usr/local/gnu/bin:$PATH
+export LD_LIBRARY_PATH=/usr/local/gnu/lib:$LD_LIBRARY_PATH
+
+(3) Install gcc-9.2.0/gfortran-9.2.0
+
+brew install gcc@9
+
+export CC=gcc-9
+export FC=gfortran-9
+export CXX=g++-9
+
+(4) Install wget-0.20.1
+
+brew install wget
+
+(5) Install cmake-3.16.2
+
+brew install cmake
+
+(6) Install OpenMPI-4.0.2 jusing the same compilers that will be used for the model and the libraries
+/usr/local/gnu/src
+wget https://download.open-mpi.org/release/open-mpi/v4.0/openmpi-4.0.2.tar.gz
+tar -xf openmpi-4.0.2.tar.gz
+cd openmpi-4.0.2
+./configure \
+--prefix=/usr/local/gnu 2>&1 | tee log.config
+make 2>&1 | tee log.make
+make check 2>&1 | tee log.check
+make install 2>&1 | tee log.install
+
+(7) Install missing external libraries
+cd /usr/local/gnu/src
+# DH* TEMPORARY FOR DEVELOPMENT/TESTING
+# currently this is still the master branch
+#git clone --recursive https://github.com/NOAA-EMC/NCEPLIBS-external
+git clone -b esmf_make_remove_curl_add_wgrib2 --recursive https://github.com/climbfuji/NCEPLIBS-external
+# *DH
+cd NCEPLIBS-external
+mkdir build && cd build
+cmake -DCMAKE_INSTALL_PREFIX=/usr/local/gnu .. 2>&1 | tee log.cmake
+make -j 8 2>&1 | tee log.make
+# no make install needed
+
+(8) NCEPLIBS
+cd /usr/local/gnu/src
+# DH* TEMPORARY FOR DEVELOPMENT/TESTING
+#git clone -b release/public-v1 --recursive https://github.com/NOAA-EMC/NCEPLIBS
+git clone -b cmake_create_shell_script --recursive https://github.com/climbfuji/NCEPLIBS-1 NCEPLIBS
+cd NCEPLIBS
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX=/usr/local/gnu -DEXTERNAL_LIBS_DIR=/usr/local/gnu .. 2>&1 | tee log.cmake
+make -j 8 2>&1 | tee log.make
+make install 2>&1 | tee log.install
+```
