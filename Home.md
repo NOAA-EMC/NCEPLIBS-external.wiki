@@ -72,7 +72,7 @@ cd /usr/local/gnu/src
 # DH* TEMPORARY FOR DEVELOPMENT/TESTING
 # currently this is still the master branch
 #git clone --recursive https://github.com/NOAA-EMC/NCEPLIBS-external
-git clone -b esmf_make_remove_curl_add_wgrib2 --recursive https://github.com/climbfuji/NCEPLIBS-external
+git clone -b esmf_make_remove_curl_add_wgrib2 --recursive https://github.com/climbfuji/NCEPLIBS-external-1
 # *DH
 cd NCEPLIBS-external
 mkdir build && cd build
