@@ -2,6 +2,8 @@
 
 Please see the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external) for a general overview. The following sections provide instructions for how to set up systems using macOS or Linux in order to compile NCEPLIBS-external, NCEPLIBS and the UFS applications that require those libraries.
 
+Last update: will be set later when work on this wiki has settled down
+
 ## Warning
 
 This documentation as well as the libraries are work in progress and currently undergoing rapid development. Do not expect any of this to work.
@@ -12,9 +14,9 @@ Supported systems are macOS and Linux using the open-source GNU compilers (or a 
 
 Note that Windows systems and other compilers (e.g. PGI) are not supported at this time.
 
-### macOS Mojave or Catalina 10.15.2 using gcc-9.2.0 + gfortran-9.2.0
+### macOS Mojave or Catalina using gcc-9.2.0 + gfortran-9.2.0
 
-The following instructions were tested on a clean macOS system. Homebrew is used to install the GNU (gcc+gfortran) compilers. The MPI library is compiled manually with these compilers. Note that the `export` statements are required for the subsequent steps, as well as for building NCEPLIBS-external, NCEPLIBS and UFS applications.
+The following instructions were tested on a clean macOS systems (Mojave 1.14.6 and Catalina 10.15.2). Homebrew is used to install the GNU (gcc+gfortran) compilers. The MPI library is compiled manually with these compilers. Note that the `export` statements are required for the subsequent steps, as well as for building NCEPLIBS-external, NCEPLIBS and UFS applications.
 
 ```
 (1) Install homebrew
