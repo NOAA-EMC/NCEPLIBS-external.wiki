@@ -33,8 +33,8 @@ exit
 cd /usr/local/ufs-release-v1
 mkdir src
 
-### NEEDED? TRY WITHOUT ... export PATH=/usr/local/gnu/bin:$PATH
-### NEEDED? TRY WITHOUT ... export LD_LIBRARY_PATH=/usr/local/gnu/lib:$LD_LIBRARY_PATH
+export PATH=/usr/local/ufs-release-v1/bin:$PATH
+### DO WE NEED THIS? TEST WITHOUT export LD_LIBRARY_PATH=/usr/local/ufs-release-v1/lib:$LD_LIBRARY_PATH
 
 (3) Install gcc-9.2.0/gfortran-9.2.0
 
@@ -63,9 +63,12 @@ make 2>&1 | tee log.make
 make check 2>&1 | tee log.check
 make install 2>&1 | tee log.install
 
-This can be simplified:
-brew install --build-from-source openmpi
-
+# THIS DIDN'T WORK:
+### This can be simplified:
+### brew install --build-from-source openmpi
+### Also not working (fails to build)
+### brew install --verbose --cc=$CC --build-from-source openmpi
+#
 
 (7) Install missing external libraries
 cd /usr/local/ufs-release-v1/src
