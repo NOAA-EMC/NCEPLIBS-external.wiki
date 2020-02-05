@@ -50,7 +50,6 @@ brew install wget
 
 brew install cmake
 ```
-
 **Install missing external libraries from NCEPLIBS-external**
 
 The user is referred to the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/) of this repository for more detailed instructions on how to build NCEPLIBS-external and configure it. The default configuration assumes that all dependencies are built and installed: MPI, netCDF, ...
