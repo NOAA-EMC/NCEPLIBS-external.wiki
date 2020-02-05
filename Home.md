@@ -1,6 +1,6 @@
 # Welcome to the NCEPLIBS-external wiki!
 
-Please see the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external) for a general overview. The following sections provide instructions for how to set up systems using macOS or Linux in order to compile NCEPLIBS-external, NCEPLIBS and the UFS applications that require those libraries.
+Please see the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/) for a general overview. The following sections provide instructions for how to set up systems using macOS or Linux in order to compile NCEPLIBS-external, NCEPLIBS and the UFS applications that require those libraries.
 
 Last update: will be set later when work on this wiki has settled down
 
@@ -16,8 +16,9 @@ Note that Windows systems and other compilers (e.g. PGI) are not supported at th
 
 ### macOS Mojave or Catalina using gcc-9.2.0 + gfortran-9.2.0
 
-The following instructions were tested on a clean macOS systems (Mojave 1.14.6 and Catalina 10.15.2). Homebrew is used to install the GNU (gcc+gfortran) compilers. The MPI library is compiled manually with these compilers. Note that the `export` statements are required for the subsequent steps, as well as for building NCEPLIBS-external, NCEPLIBS and UFS applications.
+The following instructions were tested on a clean macOS systems (Mojave 1.14.6 and Catalina 10.15.2). Homebrew is used to install the GNU (gcc+gfortran) compilers. Note that the `export` statements are required for the subsequent steps, as well as for building NCEPLIBS-external, NCEPLIBS and UFS applications.
 
+**Install homebrew, the GNU compilers and other utilities**
 ```
 (1) Install homebrew
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
@@ -32,9 +33,6 @@ chown YOUR_USERNAME:YOUR_GROUPNAME /usr/local/ufs-release-v1
 exit
 cd /usr/local/ufs-release-v1
 mkdir src
-
-export PATH=/usr/local/ufs-release-v1/bin:$PATH
-### DO WE NEED THIS? TEST WITHOUT export LD_LIBRARY_PATH=/usr/local/ufs-release-v1/lib:$LD_LIBRARY_PATH
 
 (3) Install gcc-9.2.0/gfortran-9.2.0
 
@@ -51,43 +49,26 @@ brew install wget
 (5) Install cmake-3.16.2
 
 brew install cmake
+```
 
-(6) Install OpenMPI-4.0.2 jusing the same compilers that will be used for the model and the libraries
+**Install missing external libraries from NCEPLIBS-external**
+
+The user is referred to the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/) of this repository for more detailed instructions on how to build NCEPLIBS-external and configure it. The default configuration assumes that all dependencies are built and installed: MPI, netCDF, ...
+```
 cd /usr/local/ufs-release-v1/src
-wget https://download.open-mpi.org/release/open-mpi/v4.0/openmpi-4.0.2.tar.gz
-tar -xf openmpi-4.0.2.tar.gz
-cd openmpi-4.0.2
-./configure \
---prefix=/usr/local/ufs-release-v1 2>&1 | tee log.config
-make 2>&1 | tee log.make
-make check 2>&1 | tee log.check
-make install 2>&1 | tee log.install
-
-# THIS DIDN'T WORK:
-### This can be simplified:
-### brew install --build-from-source openmpi
-### Also not working (fails to build)
-### brew install --verbose --cc=$CC --build-from-source openmpi
-#
-
-(7) Install missing external libraries
-cd /usr/local/ufs-release-v1/src
-# DH* TEMPORARY FOR DEVELOPMENT/TESTING
-# currently this is still the master branch
-#git clone --recursive https://github.com/NOAA-EMC/NCEPLIBS-external
-git clone -b esmf_make_remove_curl_add_wgrib2 --recursive https://github.com/climbfuji/NCEPLIBS-external-1
-# *DH
+git clone --recursive https://github.com/NOAA-EMC/NCEPLIBS-external
 cd NCEPLIBS-external
 mkdir build && cd build
 cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ufs-release-v1 .. 2>&1 | tee log.cmake
 make -j 8 2>&1 | tee log.make
 # no make install needed
+```
+**Install NCEPLIBS**
 
-(8) NCEPLIBS
+The user is referred to the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS/) of the NCEPLIBS GitHub repository **THIS DOES NOT YET EXIST!** for more detailed instructions on how to configure and build NCEPLIBS. The default configuration assumes that all dependencies were built by NCEPLIBS-external as described above.
+```
 cd /usr/local/ufs-release-v1
-# DH* TEMPORARY FOR DEVELOPMENT/TESTING
-#git clone -b release/public-v1 --recursive https://github.com/NOAA-EMC/NCEPLIBS
-git clone -b cmake_create_shell_script --recursive https://github.com/climbfuji/NCEPLIBS-1 NCEPLIBS
+git clone -b release/public-v1 --recursive https://github.com/NOAA-EMC/NCEPLIBS
 cd NCEPLIBS
 mkdir build
 cd build
