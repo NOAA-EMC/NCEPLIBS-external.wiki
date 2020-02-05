@@ -66,7 +66,7 @@ make -j 8 2>&1 | tee log.make
 
 The user is referred to the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS/) of the NCEPLIBS GitHub repository **THIS DOES NOT YET EXIST!** for more detailed instructions on how to configure and build NCEPLIBS. The default configuration assumes that all dependencies were built by NCEPLIBS-external as described above.
 ```
-cd /usr/local/ufs-release-v1
+cd /usr/local/ufs-release-v1/src
 git clone -b release/public-v1 --recursive https://github.com/NOAA-EMC/NCEPLIBS
 cd NCEPLIBS
 mkdir build
