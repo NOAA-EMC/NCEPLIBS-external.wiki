@@ -75,3 +75,8 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ufs-release-v1 -DEXTERNAL_LIBS_DIR=/usr/
 make -j 8 2>&1 | tee log.make
 make install 2>&1 | tee log.install
 ```
+
+### Red Hat Enterprise Linux 8.x
+
+WORK IN PROGRESS ... (Dom's task)
+
