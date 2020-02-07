@@ -49,6 +49,9 @@ brew install wget
 (5) Install cmake-3.16.2
 
 brew install cmake
+
+(6) Install coreutils-8.31 (required later for running the UFS models)
+brew install coreutils
 ```
 **Install missing external libraries from NCEPLIBS-external**
 
