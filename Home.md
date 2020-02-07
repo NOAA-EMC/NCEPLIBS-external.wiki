@@ -55,7 +55,7 @@ brew install cmake
 The user is referred to the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/) of this repository for more detailed instructions on how to build NCEPLIBS-external and configure it. The default configuration assumes that all dependencies are built and installed: MPI, netCDF, ...
 ```
 cd /usr/local/ufs-release-v1/src
-git clone --recursive https://github.com/NOAA-EMC/NCEPLIBS-external
+git clone -b ufs-v1.0.0.alpha01 --recursive https://github.com/NOAA-EMC/NCEPLIBS-external
 cd NCEPLIBS-external
 mkdir build && cd build
 cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ufs-release-v1 .. 2>&1 | tee log.cmake
