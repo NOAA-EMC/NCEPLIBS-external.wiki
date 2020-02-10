@@ -14,6 +14,6 @@ Supported systems are macOS and Linux using the open-source GNU compilers (or a 
 
 Note that Windows systems and other compilers (e.g. PGI) are not supported at this time.
 
-- Setup instructions for [macOS using gcc and gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Setup-instructions-for-macOS-using-gcc-and-gfortran)
+- Setup instructions for [macOS using gcc and gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Setup-instructions-for-macOS-Mojave-Catalina-using-gcc-and-gfortran)
 
 - Setup instructions for [Red Hat using gcc and gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Setup-instructions-for-redhat-using-gcc-and-gfortran)
