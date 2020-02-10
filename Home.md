@@ -17,3 +17,9 @@ Note that Windows systems and other compilers (e.g. PGI) are not supported at th
 - Setup instructions for [macOS using gcc and gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Setup-instructions-for-macOS-Mojave-Catalina-using-gcc-and-gfortran)
 
 - Setup instructions for [Red Hat using gcc and gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Setup-instructions-for-Red-Hat-8-using-gcc-and-gfortran)
+
+## Setup instructions for preconfigured systems
+
+Preconfigured systems do have existing installations of NCEPLIBS-external and NCEPLIBS. Users should not have to build any of these unless new versions of the external libraries or the NCEPLIBS are to be tested. In this case, the following instructions will be useful to repeat the steps the UFS developers have taken.
+
+To be continued ...
