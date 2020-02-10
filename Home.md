@@ -16,7 +16,7 @@ Note that Windows systems and other compilers (e.g. PGI) are not supported at th
 
 - Setup instructions for [macOS using gcc and gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Setup-instructions-for-macOS-using-gcc-and-gfortran)
 
-- Setup instructions for [Red Hat gcc-8.3.1 gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Setup-instructions-for-macOS-using-gcc-and-gfortran)
+- Setup instructions for [Red Hat gcc-8.3.1 gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Setup-instructions-for-redhat-using-gcc-and-gfortran)
 
 ### Red Hat Enterprise Linux 8.1 using gcc-8.3.1 and gfortran-8.3.1
 
