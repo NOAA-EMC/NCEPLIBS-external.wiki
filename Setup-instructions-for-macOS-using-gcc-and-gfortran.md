@@ -62,3 +62,8 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ufs-release-v1 -DEXTERNAL_LIBS_DIR=/usr/
 make -j 8 2>&1 | tee log.make
 make install 2>&1 | tee log.install
 ```
+To build the UFS models, source the shell script created by the NCEPLIBS installation and adjust the stacksize:
+```
+ulimit -S -s unlimited
+. /usr/local/ufs-release-v1/bin/setenv_nceplibs.sh
+```
