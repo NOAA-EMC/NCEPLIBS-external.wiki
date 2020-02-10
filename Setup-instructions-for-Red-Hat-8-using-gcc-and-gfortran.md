@@ -68,8 +68,8 @@ make -j16 2>&1 | tee log.make
 make install 2>&1 | tee log.install
 ```
 
-Note: in our test of the simple test case of the UFS weather model (https://github.com/ufs-community/ufs-weather-model/wiki/Getting-Started#3-download-a-test-case), it was necessary to set the number of Open MP threads to 1 (see also https://github.com/ufs-community/ufs-weather-model/issues/51) and adjust the stacksize:
+To build and run the UFS models, source the shell script created by the NCEPLIBS installation and adjust the stacksize:
 ```
 ulimit -s unlimited
-OMP_NUM_THREADS=1 time mpiexec -n 8 ./ufs_weather_model 2>&1 | tee ufs_weather_model.log
+. /usr/local/ufs-release-v1/bin/setenv_nceplibs.sh
 ```
