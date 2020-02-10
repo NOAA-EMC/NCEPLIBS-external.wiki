@@ -36,6 +36,7 @@ mkdir src
 ```
 **Install missing external libraries from NCEPLIBS-external**
 
+The user is referred to [this page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Building-NCEPLIBS-external) for more detailed instructions on how to build NCEPLIBS-external and configure it (e.g., how to turn off building certain packages such as MPI etc). The default configuration assumes that all dependencies are built and installed: MPI, netCDF, ...
 ```
 cd /usr/local/ufs-release-v1/src
 git clone -b ufs-v1.0.0.alpha01 --recursive https://github.com/NOAA-EMC/NCEPLIBS-external
