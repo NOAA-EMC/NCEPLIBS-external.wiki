@@ -14,70 +14,9 @@ Supported systems are macOS and Linux using the open-source GNU compilers (or a 
 
 Note that Windows systems and other compilers (e.g. PGI) are not supported at this time.
 
-### macOS Mojave or Catalina using gcc-9.2.0 + gfortran-9.2.0
+- Setup instructions for [macOS using gcc and gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Setup-instructions-for-macOS-using-gcc-and-gfortran)
 
-The following instructions were tested on a clean macOS systems (Mojave 1.14.6 and Catalina 10.15.2). Homebrew is used to install the GNU (gcc+gfortran) compilers. Note that the `export` statements are required for the subsequent steps, as well as for building NCEPLIBS-external, NCEPLIBS and UFS applications.
-
-**Install homebrew, the GNU compilers and other utilities**
-```
-(1) Install homebrew
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-
-(1a) Mojave only: Install SDK headers
-open /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg
-
-(2) Create directories
-sudo su
-mkdir /usr/local/ufs-release-v1
-chown YOUR_USERNAME:YOUR_GROUPNAME /usr/local/ufs-release-v1
-exit
-cd /usr/local/ufs-release-v1
-mkdir src
-
-(3) Install gcc-9.2.0/gfortran-9.2.0
-
-brew install gcc@9
-
-export CC=gcc-9
-export FC=gfortran-9
-export CXX=g++-9
-
-(4) Install wget-0.20.1
-
-brew install wget
-
-(5) Install cmake-3.16.2
-
-brew install cmake
-
-(6) Install coreutils-8.31 (required later for running the UFS models)
-brew install coreutils
-```
-**Install missing external libraries from NCEPLIBS-external**
-
-The user is referred to the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/) of this repository for more detailed instructions on how to build NCEPLIBS-external and configure it. The default configuration assumes that all dependencies are built and installed: MPI, netCDF, ...
-```
-cd /usr/local/ufs-release-v1/src
-git clone -b ufs-v1.0.0.alpha01 --recursive https://github.com/NOAA-EMC/NCEPLIBS-external
-cd NCEPLIBS-external
-mkdir build && cd build
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ufs-release-v1 .. 2>&1 | tee log.cmake
-make -j 8 2>&1 | tee log.make
-# no make install needed
-```
-**Install NCEPLIBS**
-
-The user is referred to the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS/) of the NCEPLIBS GitHub repository **THIS DOES NOT YET EXIST!** for more detailed instructions on how to configure and build NCEPLIBS. The default configuration assumes that all dependencies were built by NCEPLIBS-external as described above.
-```
-cd /usr/local/ufs-release-v1/src
-git clone -b release/public-v1 --recursive https://github.com/NOAA-EMC/NCEPLIBS
-cd NCEPLIBS
-mkdir build
-cd build
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ufs-release-v1 -DEXTERNAL_LIBS_DIR=/usr/local/ufs-release-v1 .. 2>&1 | tee log.cmake
-make -j 8 2>&1 | tee log.make
-make install 2>&1 | tee log.install
-```
+- Setup instructions for [Red Hat gcc-8.3.1 gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Setup-instructions-for-macOS-using-gcc-and-gfortran)
 
 ### Red Hat Enterprise Linux 8.1 using gcc-8.3.1 and gfortran-8.3.1
 
