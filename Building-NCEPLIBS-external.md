@@ -1,6 +1,9 @@
-## Building NCEPLIBS-external
+## Required Software 
 
 To build NCEPLIBS-external, follow the setup instructions for your platform to configure at minimum the compiler. 
+
+## Get and Build the Code
+
 ```
 # Replace "master" with the tag that is supposed to be used
 git clone -b master --recursive https://github.com/NOAA-EMC/NCEPLIBS-external
@@ -15,6 +18,8 @@ If `-DCMAKE_INSTALL_PREFIX=` is omitted, the libraries will be installed in dire
 By default, NCEPLIBS-external will build and install all libraries listed above except the optional CMake (see next section when this is needed). This is primarily targeted for users who are setting up their own workstations in order to get a consistent software stack. It is important that the MPI wrappers use the same compiler that is used to compile the other external libraries, the NCEP libraries and any UFS application that depends on those. 
 
 Users working on HPC systems should use the MPI libraries installed by the system administrators for the compiler they want to use. Usually compilers and MPI libraries can be loaded as modules on those systems. If other dependencies such as netCDF are also provided as modules for the target compiler, then these should also be used. In this case, users need to turn off explicitly the build of those libraries as follows:
+
+## Turn Off Specific Libraries
 
 *How to turn off building ...*
 
@@ -40,7 +45,7 @@ Users working on HPC systems should use the MPI libraries installed by the syste
 
 The above options to turn off selected components can also be used by advanced users who already have parts of the software stack installed for the UFS.
 
-## Requirements
+## Required Software
 
 1. CMake version 3.14 or newer. If the `cmake` command above fails because the existing CMake version is too old, you need to install a newer version. The NCEPLIBS-external code contains
 `cmake-3.16.3` in subdirectory `cmake-src`. To install this version:
@@ -82,6 +87,3 @@ For building NCEPLIBS-external, use `/full_path_to_where_you_installed_cmake/bin
     - If the offending library is a prerequisite for a build target (i.e. HDF5 is a prerequisite for NetCDF) and the build target itself is already installed on the system, try to turn off the build target (e.g. `option(BUILD_NETCDF "Build NetCDF?" OFF)`)
     - If the offending library is a prerequisite for a build target (i.e. HDF5 is a prerequisite for NetCDF) and the build target itself is _not_ installed on the system, you need to install the build target using the same method you used for installing the offending library and turn it off in `CMakeLists.txt`.
 
-## Support
-
-MISSING
