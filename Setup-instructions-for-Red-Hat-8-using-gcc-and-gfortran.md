@@ -39,7 +39,7 @@ mkdir src
 The user is referred to [this page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Building-NCEPLIBS-external) for more detailed instructions on how to build NCEPLIBS-external and configure it (e.g., how to turn off building certain packages such as MPI etc). The default configuration assumes that all dependencies are built and installed: MPI, netCDF, ...
 ```
 cd /usr/local/ufs-release-v1/src
-git clone -b ufs-v1.0.0.alpha01 --recursive https://github.com/NOAA-EMC/NCEPLIBS-external
+git clone -b ufs-v1.0.0.beta01 --recursive https://github.com/NOAA-EMC/NCEPLIBS-external
 cd NCEPLIBS-external
 # Install cmake 3.16.3 (default OS version is too old)
 cd cmake-src
@@ -57,11 +57,8 @@ make -j16 2>&1 | tee log.make
 The user is referred to the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS/) of the NCEPLIBS GitHub repository **THIS DOES NOT YET EXIST!** for more detailed instructions on how to configure and build NCEPLIBS. The default configuration assumes that all dependencies were built by NCEPLIBS-external as described above.
 ```
 cd /usr/local/ufs-release-v1/src
-git clone -b release/public-v1 --recursive https://github.com/NOAA-EMC/NCEPLIBS
+git clone -b ufs-v1.0.0.beta01 --recursive https://github.com/NOAA-EMC/NCEPLIBS
 cd NCEPLIBS
-# DH* temporary: turn off static linking of gfortran library, broken on Redhat 8
-sed -i 's/set(link_flags "-static-libgfortran")/#set(link_flags "-static-libgfortran")/g' NCEPLIBS-grib_util/sorc/copygb2.fd/CMakeLists.txt
-# *DH
 mkdir build
 cd build
 /usr/local/ufs-release-v1/bin/cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ufs-release-v1 -DEXTERNAL_LIBS_DIR=/usr/local/ufs-release-v1 .. 2>&1 | tee log.cmake
