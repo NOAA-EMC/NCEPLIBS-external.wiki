@@ -1,6 +1,12 @@
 # Welcome to the NCEPLIBS-external wiki!
 
-Please see the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/) for a general overview. The following sections provide instructions for how to set up systems using macOS or Linux in order to compile NCEPLIBS-external, NCEPLIBS and the UFS applications that require those libraries.
+NCEPLIBS-external and an associated repository, NCEPLIBS, together enable you satisfy the library dependencies for the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki). For an overview of NCEPLIBS and NCEPLIBS-external, see the [NCEPLIBS wiki](https://github.com/NOAA-EMC/NCEPLIBS/wiki).
+
+For information specific to NCEPLIBS-external, see [Building NCEPLIBS-external](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Building-NCEPLIBS-external) on the navigation bar at right. 
+
+The top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/) in this repository includes information about specific versions of system software needed to build the NCEPLIBS-external libraries, and specific versions of the third-party libraries that are needed for specific tags of NCEPLIBS-external itself. TODO: PLEASE CONFIRM THIS WILL BE TRUE. 
+
+The following sections provide instructions for how to set up systems using macOS or Linux in order to compile NCEPLIBS-external, NCEPLIBS and the UFS applications that require those libraries.
 
 Last update: will be set later when work on this wiki has settled down
 
