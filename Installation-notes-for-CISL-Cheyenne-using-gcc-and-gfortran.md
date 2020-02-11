@@ -6,7 +6,6 @@ module load gnu/8.3.0
 module load ncarcompilers/0.5.0
 module load netcdf/4.7.3
 module load mpt/2.19
-module use -a /glade/p/ral/jntp/GMTB/tools/modulefiles/generic
 module load cmake/3.16.4
 module li
 
@@ -42,7 +41,6 @@ module load gnu/8.3.0
 module load ncarcompilers/0.5.0
 module load netcdf/4.7.3
 module load mpt/2.19
-module use -a /glade/p/ral/jntp/GMTB/tools/modulefiles/generic
 module load cmake/3.16.4
 
 export CC=mpicc
