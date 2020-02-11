@@ -1,6 +1,6 @@
 # Welcome to the NCEPLIBS-external wiki!
 
-NCEPLIBS-external and an associated repository, NCEPLIBS, together enable you to satisfy the library dependencies for the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki). For an overview of NCEPLIBS and NCEPLIBS-external, see the [NCEPLIBS wiki](https://github.com/NOAA-EMC/NCEPLIBS/wiki).
+The software in NCEPLIBS-external and an associated repository, NCEPLIBS, together satisfy the library dependencies for the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki). For an overview of NCEPLIBS and NCEPLIBS-external, see the [NCEPLIBS wiki](https://github.com/NOAA-EMC/NCEPLIBS/wiki).
 
 For information specific to NCEPLIBS-external, see [Building NCEPLIBS-external](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Building-NCEPLIBS-external) on the navigation bar at right. 
 
