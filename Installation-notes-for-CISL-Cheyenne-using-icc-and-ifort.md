@@ -11,7 +11,7 @@ module load cmake/3.16.4
 module li
 
 > Currently Loaded Modules:
->  1) ncarenv/1.3   2) intel/19.0.5   3) ncarcompilers/0.5.0   4) mpt/2.19   5) netcdf/4.7.3   6) cmake/3.14.4
+>  1) ncarenv/1.3   2) intel/19.0.5   3) ncarcompilers/0.5.0   4) mpt/2.19   5) netcdf/4.7.3   6) cmake/3.16.4
 
 export CC=mpicc
 export FC=mpif90
