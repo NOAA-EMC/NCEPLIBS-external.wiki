@@ -46,9 +46,9 @@ Users working on HPC systems should use the MPI libraries installed by the syste
 
 The above options to turn off selected components can also be used by advanced users who already have parts of the software stack installed for the UFS.
 
-## Required Software 
+## Required Software (cont.) 
 
-TODO: CAN THIS SECTION WITH ALL THE VERSIONS BE MOVED TO THE README, AND WHATEVER IS MORE GENERAL MOVE UP TO THE REQUIRED SOFTWARE SECTION AT THE TOP OF THE PAGE (WHICH COULD POINT TO THE README)?
+TODO: CAN THIS SECTION SINCE IT'S HEAVILY VERSIONED BE MOVED TO THE README, AND THE MORE GENERAL INFO MOVE UP TO THE REQUIRED SOFTWARE SECTION AT THE TOP OF THIS PAGE (WHICH COULD POINT TO THE README)?
 
 1. CMake version 3.14 or newer. If the `cmake` command above fails because the existing CMake version is too old, you need to install a newer version. The NCEPLIBS-external code contains
 `cmake-3.16.3` in subdirectory `cmake-src`. To install this version:
