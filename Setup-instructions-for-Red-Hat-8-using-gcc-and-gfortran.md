@@ -70,4 +70,6 @@ To build and run the UFS models, source the shell script created by the NCEPLIBS
 ```
 ulimit -s unlimited
 . /usr/local/ufs-release-v1/bin/setenv_nceplibs.sh
+export CMAKE_Platform=linux.gnu
+./build.sh 2>&1 | tee build.log
 ```
