@@ -1,7 +1,6 @@
 ## Required Software 
 
 To build NCEPLIBS-external, follow the setup instructions for your platform to configure at minimum the compiler.
-TODO: CAN REQUIRED SOFTWARE BE MOVED UP HERE?
 
 ## Get and Build the Code
 
