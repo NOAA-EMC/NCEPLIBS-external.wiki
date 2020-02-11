@@ -14,7 +14,7 @@ module li
 >  1) intel/18.0.5.274   2) impi/2018.0.4   3) netcdf/4.7.0   4) cmake/3.16.3
 
 # Note: HDF5 is in: /apps/hdf5/1.10.5/intel/18.0.5.274
-# Note: ZLIB, PNG and Jasper are in: /usr/include, /usr/lib64/
+# Note: ZLIB and PNG are in: /usr/include, /usr/lib64/
 
 export CC=icc
 export CXX=icpc
