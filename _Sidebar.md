@@ -1,7 +1,5 @@
 **[[Home]]**
 
-**[[Building NCEPLIBS-external]]**
-
 **[[Building NCEPLIBS-external]]**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[[1. Required Software|Building NCEPLIBS-external#1-download-the-model-source-code]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[[2. Get and Build the Code|Building NCEPLIBS-external#2-compile-the-model]]<br>
