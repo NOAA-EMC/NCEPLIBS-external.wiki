@@ -4,7 +4,7 @@ The software in NCEPLIBS-external and an associated repository, NCEPLIBS, togeth
 
 For information specific to NCEPLIBS-external, see [Building NCEPLIBS-external](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Building-NCEPLIBS-external) on the navigation bar at right. 
 
-The top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/) in this repository includes information about specific versions of system software needed to build the NCEPLIBS-external libraries, and specific versions of the third-party libraries that are needed for specific tags of NCEPLIBS-external itself. TODO: PLEASE CONFIRM THIS WILL BE TRUE. 
+The top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/) in the NCEPLIBS-external repository includes information about specific versions of system software needed to build the NCEPLIBS-external libraries. It also includes which specific versions of the third-party libraries are needed for tags of NCEPLIBS-external itself. TODO: PLEASE CONFIRM THIS WILL BE TRUE. 
 
 The following sections provide instructions for how to set up systems using macOS or Linux in order to compile NCEPLIBS-external, NCEPLIBS and the UFS applications that require those libraries.
 
