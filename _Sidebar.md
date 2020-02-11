@@ -2,6 +2,12 @@
 
 **[[Building NCEPLIBS-external]]**
 
+**[[Building NCEPLIBS-external]]**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[1. Required Software|Building NCEPLIBS-external#1-download-the-model-source-code]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[2. Get and Build the Code|Building NCEPLIBS-external#2-compile-the-model]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[3. Turn Off Specific Libraries|Building NCEPLIBS-external#3-download-a-test-case]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[4. Troubleshooting|Building NCEPLIBS-external#3-download-a-test-case]]<br>
+
 ---
 **Wiki Links**
 * [[UFS|https://github.com/ufs-community/ufs/wiki]]<br>
