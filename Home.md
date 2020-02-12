@@ -1,6 +1,6 @@
 # Welcome to the NCEPLIBS-external wiki!
 
-**This documentation as well as the libraries are work in progress and currently undergoing rapid development.This repository and wiki are not ready for general community use.**
+**This repository and wiki are prapidly changing and not ready for general community use.**
 
 This wiki includes an overview describing how the software in NCEPLIBS-external and an associated repository, NCEPLIBS, satisfies the library dependencies for the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki) and the [UFS Medium-Range Weather Application](https://github.com/ufs-community/ufs-mrweather-app/wiki).
 
