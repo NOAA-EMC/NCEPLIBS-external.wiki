@@ -1,5 +1,7 @@
 # Welcome to the NCEPLIBS-external wiki!
 
+**This documentation as well as the libraries are work in progress and currently undergoing rapid development.This repository and wiki are not ready for general community use.**
+
 This wiki includes an overview describing how the software in NCEPLIBS-external and an associated repository, NCEPLIBS, satisfies the library dependencies for the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki) and the [UFS Medium-Range Weather Application](https://github.com/ufs-community/ufs-mrweather-app/wiki).
 
 For information specific to NCEPLIBS-external, see [Building NCEPLIBS-external](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Building-NCEPLIBS-external) on the navigation bar at right. 
@@ -15,12 +17,6 @@ There are two categories of libraries that are needed:
 ## Preparing to Build
 
 The following sections provide instructions for how to set up systems using macOS or Linux in order to compile NCEPLIBS-external, NCEPLIBS and the UFS applications that require those libraries.
-
-Last update: will be set later when work on this wiki has settled down
-
-## Warning
-
-This documentation as well as the libraries are work in progress and currently undergoing rapid development. Do not expect any of this to work.
 
 ## Setup instructions for supported systems
 
@@ -41,6 +37,10 @@ Preconfigured systems do have existing installations of NCEPLIBS-external and NC
 - Installation notes for [NOAA RDHPC Gaea using icc and ifort](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Installation-notes-for-NOAA-RDHPC-Gaea-using-icc-and-ifort)
 - Installation notes for [CISL Cheyenne using icc and ifort](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Installation-notes-for-CISL-Cheyenne-using-icc-and-ifort)
 - Installation notes for [CISL Cheyenne using gcc and gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Installation-notes-for-CISL-Cheyenne-using-gcc-and-gfortran)
+
+## Which Platforms and Compilers are Supported?
+
+[See this link for an explanation of which platforms and compilers are supported.](https://github.com/ufs-community/ufs/wiki/Pre-Configured-and-Supported-Platforms).
 
 ## Documentation and User Support
 
