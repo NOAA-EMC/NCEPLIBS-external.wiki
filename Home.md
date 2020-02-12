@@ -13,7 +13,7 @@ For information specific to NCEPLIBS-external, see [Building NCEPLIBS-external](
 
 ## Documentation and User Support
 
-The documentation for NCEPLIBS-external is on this wiki - there is not currently a User's Guide. Documentation on building bundled libraries is on the [NCEPLIBS wiki](https://github.com/NOAA-EMC/NCEPLIBS/wiki).
+The documentation for NCEPLIBS-external is on this wiki - there is not currently a User's Guide. Documentation on building an additional set of required libraries is on the [NCEPLIBS wiki](https://github.com/NOAA-EMC/NCEPLIBS/wiki).
 
 The top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/) in the NCEPLIBS-external repository includes information about specific versions of system software needed to build the NCEPLIBS-external libraries. It also includes which specific versions of the third-party libraries are needed for tags of NCEPLIBS-external itself. TODO: PLEASE CONFIRM THIS WILL BE TRUE.
 
