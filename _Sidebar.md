@@ -6,7 +6,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[[3. Turn Off Specific Libraries|Building NCEPLIBS-external#3-download-a-test-case]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[[4. Troubleshooting|Building NCEPLIBS-external#3-download-a-test-case]]<br>
 
-**[[Pre-Configured and Supported Platforms|https://github.com/ufs-community/ufs/wiki/Pre-Configured-and-Supported-Platforms]]**
+**[[Supported Platforms and Compilers|https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers]]**
 
 ---
 **Wiki Links**
