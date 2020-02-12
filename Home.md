@@ -1,10 +1,18 @@
 # Welcome to the NCEPLIBS-external wiki!
 
-The software in NCEPLIBS-external and an associated repository, NCEPLIBS, satisfies the library dependencies for the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki). For an overview of NCEPLIBS and NCEPLIBS-external, see the [NCEPLIBS wiki](https://github.com/NOAA-EMC/NCEPLIBS/wiki).
+This wiki includes an overview describing how the software in NCEPLIBS-external and an associated repository, NCEPLIBS, satisfies the library dependencies for the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki) and the [UFS Medium-Range Weather Application](https://github.com/ufs-community/ufs-mrweather-app/wiki).
 
 For information specific to NCEPLIBS-external, see [Building NCEPLIBS-external](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Building-NCEPLIBS-external) on the navigation bar at right. 
 
-The top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/) in the NCEPLIBS-external repository includes information about specific versions of system software needed to build the NCEPLIBS-external libraries. It also includes which specific versions of the third-party libraries are needed for tags of NCEPLIBS-external itself. TODO: PLEASE CONFIRM THIS WILL BE TRUE. 
+## Overview of NCEPLIBS and NCEPLIBS-external ##
+
+NCEPLIBS-external and [NCEPLIBS](https://github.com/NOAA-EMC/NCEPLIBS/wiki) contain all the libraries required to build the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki). The repositories also include scripts that will help you build those libraries. 
+
+There are two categories of libraries that are needed:
+1. Bundled libraries (NCEPLIBS). These are libraries developed for use with the UFS Weather Model. Most have a NCEPLIBS prefix in the repository, e.g. NCEPLIBS-bacio. UFS-UTILS is also included in this category. [See the list of required bundled libraries.](https://github.com/NOAA-EMC/NCEPLIBS/wiki/Bundled-Libraries)
+2. Third-party libraries (NCEPLIBS-external). These are libraries that were developed external to the UFS Weather Model. They are general software packages that are also used by other models in the community. Building these is optional, since existing builds of these libraries can be pointed to instead. [See the list of required third-party libraries.](https://github.com/NOAA-EMC/NCEPLIBS/wiki/Third-Party-Libraries)
+
+## Preparing to Build
 
 The following sections provide instructions for how to set up systems using macOS or Linux in order to compile NCEPLIBS-external, NCEPLIBS and the UFS applications that require those libraries.
 
@@ -33,3 +41,13 @@ Preconfigured systems do have existing installations of NCEPLIBS-external and NC
 - Installation notes for [NOAA RDHPC Gaea using icc and ifort](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Installation-notes-for-NOAA-RDHPC-Gaea-using-icc-and-ifort)
 - Installation notes for [CISL Cheyenne using icc and ifort](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Installation-notes-for-CISL-Cheyenne-using-icc-and-ifort)
 - Installation notes for [CISL Cheyenne using gcc and gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Installation-notes-for-CISL-Cheyenne-using-gcc-and-gfortran)
+
+## Documentation and User Support
+
+The documentation for NCEPLIBS-external is on this wiki - there is not currently a User's Guide. Documentation on building bundled libraries is on the [NCEPLIBS wiki](https://github.com/NOAA-EMC/NCEPLIBS/wiki).
+
+The top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/) in the NCEPLIBS-external repository includes information about specific versions of system software needed to build the NCEPLIBS-external libraries. It also includes which specific versions of the third-party libraries are needed for tags of NCEPLIBS-external itself. TODO: PLEASE CONFIRM THIS WILL BE TRUE.
+
+You can also get expert help through a user support forum set up specifically for issues related to build dependencies.
+
+<a href="https://forums.ufscommunity.org/forum/build-dependencies"><img width="700" alt="image_2002_build_support_forum" src="https://user-images.githubusercontent.com/3519281/74349693-d5183c80-4d71-11ea-9ecf-60baa485eac4.png"></a>
