@@ -9,7 +9,7 @@ For information specific to NCEPLIBS-external, see [Building NCEPLIBS-external](
 **NOTE: The libraries in NCEPLIBS-external must be built _before_ the libraries in NCEPLIBS.**
 ## Which Platforms and Compilers are Supported?
 
-[See this link for an explanation of which platforms and compilers are supported.](https://github.com/ufs-community/ufs/wiki/Pre-Configured-and-Supported-Platforms).
+[See this link for an explanation of which platforms and compilers are supported.](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers).
 
 ## Documentation and User Support
 
