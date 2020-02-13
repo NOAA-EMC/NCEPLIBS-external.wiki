@@ -1,6 +1,8 @@
 ## Setup instructions for NOAA RDHPC Gaea using Cray Intel-18.0.3.222
 
-**Note: this libraries still need to be tested thoroughly - for release developers only**
+**Note 1: this libraries still need to be tested thoroughly - for release developers only**
+
+**Note 2: the build instructions below reference tag 1.0.0beta01, however this version does not work - new tag will be created soon**
 
 The following instructions describe how the NCEPLIBS and dependencies were installed on Gaea.
 ```
