@@ -59,11 +59,11 @@ module load cmake/3.16.4
 module use -a /lustre/f2/pdata/esrl/gsd/ufs/modules/modulefiles/intel-18.0.3.222
 module load NCEPlibs/1.0.0.beta01
 
-export -n CC
-export -n FC
-export -n CCX
 export NETCDF=$NETCDF_DIR
-
 export CMAKE_Platform=gaea.intel
+export CMAKE_C_COMPILER=cc
+export CMAKE_CXX_COMPILER=CC
+export CMAKE_Fortran_COMPILER=ftn
+
 ./build.sh 2>&1 | tee build.log
 ```
