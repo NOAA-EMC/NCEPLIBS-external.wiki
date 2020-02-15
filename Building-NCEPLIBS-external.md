@@ -1,6 +1,61 @@
 ## Required Software 
 
-To build NCEPLIBS-external, follow the setup instructions for your platform to configure at minimum the compiler.
+TODO: CAN THE DETAILS IN THIS SECTION SINCE IT'S HEAVILY VERSIONED BE MOVED TO THE README, AND HAVE THIS SECTION POINT TO THAT?
+
+1. CMake version 3.14 or newer. If the `cmake` command above fails because the existing CMake version is too old, you need to install a newer version. The NCEPLIBS-external code contains
+`cmake-3.16.3` in subdirectory `cmake-src`. To install this version:
+```
+cd ../cmake-src # assuming you are still in the build directory
+./bootstrap --prefix=INSERT_PATH_HERE
+make
+make install
+cd ../build
+rm -fr CMakeCache.txt CMakeFiles
+```
+For building NCEPLIBS-external, use `/full_path_to_where_you_installed_cmake/bin/cmake` instead of just `cmake`.
+
+2. A supported C/C++ and Fortran compiler, see table below. Other versions may work, in particular if close to the versions listed below. If the chosen compiler is not the default compiler on the system, set the environment variables `export CC=...`, `export CXX=...`, `export FC=...`, before invoking `cmake`.
+
+| Compiler vendor | Supported (tested) versions                                |
+|-----------------|------------------------------------------------------------|
+| Intel           | 18.0.3.222, 18.0.5.274, 19.0.2.187, 19.0.5.281             |
+| GNU             | 8.3.0, 9.1.0, 9.2.0                                        |
+
+3. A supported MPI library unless installed as part of NCEPLIBS-external, see table below. Other versions may work, in particular if close to the versions listed below. It is recommended to compile the MPI library with the same compilers used to compile NCEPLIBS-external.
+
+| MPI library     | Supported (tested) versions                                |
+|-----------------|------------------------------------------------------------|
+| MPICH           | 3.3.1, 3.3.2                                               |
+| MVAPICH2        | 2.3.3                                                      |
+| Open MPI        | 4.0.2                                                      |
+| Intel MPI       | 2018.0.4, 2019.6.154                                       |
+| SGI MPT         | 2.19                       
+
+## Preparing to Build 
+
+The following sections provide instructions for how to set up systems using macOS or Linux in order to compile NCEPLIBS-external, NCEPLIBS and the UFS applications that require those libraries.
+
+Definitions of the different support levels (e.g. pre-configured, configurable) are on the [Supported Platforms and Compilers](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers) page.
+
+### Setup instructions for configurable systems
+
+Configurable systems are macOS and Linux using the open-source GNU compilers (or a combination of the LLVM clang and GNU gfortran compiler for macOS), and the Intel compilers. Instructions are provided for selected versions of macOS and several Linux distributions/versions. As OS, compiler and library versions evolve over time, the instructions may not reflect the latest versions at all time. They should, however, work if the versions do not differ significantly.
+
+Note that Windows systems and other compilers (e.g. PGI) are not supported at this time.
+
+- Setup instructions for [macOS using gcc and gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Setup-instructions-for-macOS-Mojave-Catalina-using-gcc-and-gfortran)
+- Setup instructions for [macOS using clang and gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Setup-instructions-for-macOS-Mojave-Catalina-using-clang-and-gfortran)
+- Setup instructions for [Red Hat using gcc and gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Setup-instructions-for-Red-Hat-8-using-gcc-and-gfortran)
+
+### Setup instructions for pre-configured systems
+
+Pre-configured systems do have existing installations of NCEPLIBS-external and NCEPLIBS. Users should not have to build any of these unless new versions of the external libraries or the NCEPLIBS are to be tested. In this case, the following instructions will be useful to repeat the steps the UFS developers have taken. They can also be useful for users trying to install NCEPLIBS-external and NCEPLIBS on other HPC platforms with preinstalled MPI, netCDF, ...
+
+- Installation notes for [NOAA RDHPC Hera using icc and ifort](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Installation-notes-for-NOAA-RDHPC-Hera-using-icc-and-ifort)
+- Installation notes for [NOAA RDHPC Jet using icc and ifort](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Installation-notes-for-NOAA-RDHPC-Jet-using-icc-and-ifort)
+- Installation notes for [NOAA RDHPC Gaea using icc and ifort](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Installation-notes-for-NOAA-RDHPC-Gaea-using-icc-and-ifort)
+- Installation notes for [CISL Cheyenne using icc and ifort](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Installation-notes-for-CISL-Cheyenne-using-icc-and-ifort)
+- Installation notes for [CISL Cheyenne using gcc and gfortran](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Installation-notes-for-CISL-Cheyenne-using-gcc-and-gfortran)
 
 ## Get and Build the Code
 
@@ -43,40 +98,7 @@ Users working on HPC systems should use the MPI libraries installed by the syste
 
 10. ESMF: Add `-DBUILD_ESMF=OFF` to the cmake flags and set the environment variable `ESMFMKFILE` to point to the file `esmf.mk` of the ESMF installation.
 
-The above options to turn off selected components can also be used by advanced users who already have parts of the software stack installed for the UFS.
-
-## Required Software (cont.) 
-
-TODO: CAN THIS SECTION SINCE IT'S HEAVILY VERSIONED BE MOVED TO THE README, AND THE MORE GENERAL INFO MOVE UP TO THE REQUIRED SOFTWARE SECTION AT THE TOP OF THIS PAGE (WHICH COULD POINT TO THE README)?
-
-1. CMake version 3.14 or newer. If the `cmake` command above fails because the existing CMake version is too old, you need to install a newer version. The NCEPLIBS-external code contains
-`cmake-3.16.3` in subdirectory `cmake-src`. To install this version:
-```
-cd ../cmake-src # assuming you are still in the build directory
-./bootstrap --prefix=INSERT_PATH_HERE
-make
-make install
-cd ../build
-rm -fr CMakeCache.txt CMakeFiles
-```
-For building NCEPLIBS-external, use `/full_path_to_where_you_installed_cmake/bin/cmake` instead of just `cmake`.
-
-2. A supported C/C++ and Fortran compiler, see table below. Other versions may work, in particular if close to the versions listed below. If the chosen compiler is not the default compiler on the system, set the environment variables `export CC=...`, `export CXX=...`, `export FC=...`, before invoking `cmake`.
-
-| Compiler vendor | Supported (tested) versions                                |
-|-----------------|------------------------------------------------------------|
-| Intel           | 18.0.3.222, 18.0.5.274, 19.0.2.187, 19.0.5.281             |
-| GNU             | 8.3.0, 9.1.0, 9.2.0                                        |
-
-3. A supported MPI library unless installed as part of NCEPLIBS-external, see table below. Other versions may work, in particular if close to the versions listed below. It is recommended to compile the MPI library with the same compilers used to compile NCEPLIBS-external.
-
-| MPI library     | Supported (tested) versions                                |
-|-----------------|------------------------------------------------------------|
-| MPICH           | 3.3.1, 3.3.2                                               |
-| MVAPICH2        | 2.3.3                                                      |
-| Open MPI        | 4.0.2                                                      |
-| Intel MPI       | 2018.0.4, 2019.6.154                                       |
-| SGI MPT         | 2.19                                                       |
+The above options to turn off selected components can also be used by advanced users who already have parts of the software stack installed for the UFS.                                |
 
 ## Troubleshooting
 
