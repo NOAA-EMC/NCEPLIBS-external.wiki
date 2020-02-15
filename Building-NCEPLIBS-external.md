@@ -31,7 +31,7 @@ For building NCEPLIBS-external, use `/full_path_to_where_you_installed_cmake/bin
 | Intel MPI       | 2018.0.4, 2019.6.154                                       |
 | SGI MPT         | 2.19                       
 
-## Preparing to Build 
+## Prepare to Build 
 
 The following sections provide instructions for how to set up systems using macOS or Linux in order to compile NCEPLIBS-external, NCEPLIBS and the UFS applications that require those libraries.
 
