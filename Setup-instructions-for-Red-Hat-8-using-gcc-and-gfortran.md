@@ -19,6 +19,8 @@ yum install -y git
 yum install -y make
 # Install openssl-devel-1.1.1
 yum install -y openssl-devel
+# Install patch-2.7.6
+yum install -y patch
 # Install Python-2.7.16
 yum install -y python2
 alternatives --config python
