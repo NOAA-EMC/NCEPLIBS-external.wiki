@@ -44,10 +44,7 @@ cd /lustre/f2/pdata/esrl/gsd/ufs/modules/NCEPlibs-ufs-v1.0.0.beta01/intel-18.0.3
 git clone -b ufs-v1.0.0.beta01 --recursive https://github.com/NOAA-EMC/NCEPLIBS
 cd NCEPLIBS
 mkdir build && cd build
-cmake -DEXTERNAL_LIBS_DIR=/lustre/f2/pdata/esrl/gsd/ufs/modules/NCEPlibs-ufs-v1.0.0.beta01/intel-18.0.3.222/cray-mpich-7.4.0 -DCMAKE_INSTALL_PREFIX=/lustre/f2/pdata/esrl/gsd/ufs/modules/NCEPlibs-ufs-v1.0.0.beta01/intel-18.0.3.222/cray-mpich-7.4.0 .. 2>&1 | tee log.cmake
-### DH* NOTE: NOT YET MERGED, BUT FUTURE VERSIONS WILL NEED
-#-DSTATIC_IS_DEFAULT=ON
-### *DH
+cmake -DEXTERNAL_LIBS_DIR=/lustre/f2/pdata/esrl/gsd/ufs/modules/NCEPlibs-ufs-v1.0.0.beta01/intel-18.0.3.222/cray-mpich-7.4.0 -DCMAKE_INSTALL_PREFIX=/lustre/f2/pdata/esrl/gsd/ufs/modules/NCEPlibs-ufs-v1.0.0.beta01/intel-18.0.3.222/cray-mpich-7.4.0 -DSTATIC_IS_DEFAULT=ON .. 2>&1 | tee log.cmake
 make VERBOSE=1 2>&1 | tee log.make
 make install VERBOSE=1 2>&1 | tee log.install
 ```
