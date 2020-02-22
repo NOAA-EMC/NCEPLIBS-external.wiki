@@ -4,7 +4,7 @@
 
 This wiki includes an overview describing how the software in NCEPLIBS-external and an associated repository, NCEPLIBS, satisfies the library dependencies for the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki) and the [UFS Medium-Range Weather Application](https://github.com/ufs-community/ufs-mrweather-app/wiki).
 
-For information specific to NCEPLIBS-external, see [Building NCEPLIBS-external](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/Building-NCEPLIBS-external) on the navigation bar at right. 
+For information specific to NCEPLIBS-external, see the README file at the top level of this repository. Be sure to use the branch or tag that corresponds to the version of the code that you are using.. 
 
 **NOTE: The libraries in NCEPLIBS-external must be built _before_ the libraries in NCEPLIBS.**
 ## Which Platforms and Compilers are Supported?
@@ -13,9 +13,7 @@ For information specific to NCEPLIBS-external, see [Building NCEPLIBS-external](
 
 ## Documentation and User Support
 
-The documentation for NCEPLIBS-external is on this wiki - there is not currently a User's Guide. Documentation on building an additional set of required libraries is on the [NCEPLIBS wiki](https://github.com/NOAA-EMC/NCEPLIBS/wiki).
-
-The top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/) in the NCEPLIBS-external repository includes information about specific versions of system software needed to build the NCEPLIBS-external libraries. It also includes which specific versions of the third-party libraries are needed for tags of NCEPLIBS-external itself. TODO: PLEASE CONFIRM THIS WILL BE TRUE.
+The documentation for NCEPLIBS-external is on this wiki and in the README - there is not currently a User's Guide. Documentation on building an additional set of required libraries is on the [NCEPLIBS wiki](https://github.com/NOAA-EMC/NCEPLIBS/wiki) and README.
 
 You can also get expert help through a user support forum set up specifically for issues related to build dependencies.
 
