@@ -4,7 +4,7 @@
 
 This wiki includes an overview describing how the software in NCEPLIBS-external and an associated repository, NCEPLIBS, satisfies the library dependencies for the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki) and the [UFS Medium-Range Weather Application](https://github.com/ufs-community/ufs-mrweather-app/wiki).
 
-For information specific to NCEPLIBS-external, see the README file at the top level of this repository. Be sure to use the branch or tag that corresponds to the version of the code that you are using.. 
+For information specific to NCEPLIBS-external, see the README file at the top level of this repository. Be sure to use the branch or tag that corresponds to the version of the code that you are using.
 
 **NOTE: The libraries in NCEPLIBS-external must be built _before_ the libraries in NCEPLIBS.**
 ## Which Platforms and Compilers are Supported?
