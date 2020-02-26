@@ -1,32 +1,31 @@
 # Welcome to the NCEPLIBS-external wiki!
 
-**This repository and wiki are rapidly changing and not ready for general community use.**
-
-This wiki includes an overview describing how the software in NCEPLIBS-external and an associated repository, NCEPLIBS, satisfies the library dependencies for the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki) and the [UFS Medium-Range Weather Application](https://github.com/ufs-community/ufs-mrweather-app/wiki).
-
-For instructions on how to build the libraries in NCEPLIBS-external, see the README file at the top level of this repository. Be sure to use the branch or tag that corresponds to the version of the code that you are using.
-
-**NOTE: The libraries in NCEPLIBS-external must be built _before_ the libraries in NCEPLIBS.**
-## Which Platforms and Compilers are Supported?
-
-[See this link for an explanation of which platforms and compilers are supported](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers).
-
-## Documentation and User Support
-
-The documentation for NCEPLIBS-external is on this wiki and in the README - there is not currently a User's Guide. Documentation on building an additional set of required libraries is on the [NCEPLIBS wiki](https://github.com/NOAA-EMC/NCEPLIBS/wiki) and README.
-
-You can also get expert help through a user support forum set up specifically for issues related to build dependencies.
-
-<a href="https://forums.ufscommunity.org/forum/build-dependencies"><img width="700" alt="image_2002_build_support_forum" src="https://user-images.githubusercontent.com/3519281/74349693-d5183c80-4d71-11ea-9ecf-60baa485eac4.png"></a>
-
-## Overview of NCEPLIBS and NCEPLIBS-external ##
-
 NCEPLIBS-external and [NCEPLIBS](https://github.com/NOAA-EMC/NCEPLIBS/wiki) contain all the libraries required to build the [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki) and the [UFS Medium-Range Weather Application](https://github.com/ufs-community/ufs-mrweather-app/wiki). The repositories also include scripts that will help you build those libraries. 
 
 There are two categories of libraries that are needed:
 1. Bundled libraries (NCEPLIBS). These are libraries developed for use with the UFS Weather Model. Most have a NCEPLIBS prefix in the repository, e.g. NCEPLIBS-bacio. UFS-UTILS is also included in this category. [See the list of required bundled libraries.](https://github.com/NOAA-EMC/NCEPLIBS/wiki/Bundled-Libraries)
 2. Third-party libraries (NCEPLIBS-external). These are libraries that were developed external to the UFS Weather Model. They are general software packages that are also used by other models in the community. Building these is optional, since existing builds of these libraries can be pointed to instead. [See the list of required third-party libraries.](https://github.com/NOAA-EMC/NCEPLIBS/wiki/Third-Party-Libraries)
 
-The NCEPLIBS-external libraries must be built before the NCEPLIBS libraries.
+**NOTE: The libraries in NCEPLIBS-external must be built _before_ the libraries in NCEPLIBS.**
+
+## Documentation and User Support
+
+[See this link for an explanation of which platforms and compilers are supported](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers). This will help to determine if you need to build NCEPLIBS and NCEPLIBS-external or are working on a system that is already pre-configured.
+
+It is a good idea to check the platform- and compiler-specific README files in the doc/ directory of this repository as a first step, to see if your system or one similar to it is included. These files have detailed instructions for building NCEPLIBS-external, NCEPLIBS, _and_ the UFS Weather Model. They may be all the documentation you need. Be sure to use the branch or tag that corresponds to the version of the application or model code that you are using.
+
+If your platform is not included in the platform- and compiler-specific README files, there is a more generic set of instructions in the README file at the top level of this repository, and at the top level of the NCEPLIBS repository. It may still be a good idea to look at the closest platform- and compiler-specific README for help. Again, be sure to use the branch or tag that corresponds to the version of the code that you are using.
+
+The top-level README in this repository includes a troubleshooting section that may be helpful.
+
+You can also get expert help through a user support forum set up specifically for issues related to build dependencies.
+
+<a href="https://forums.ufscommunity.org/forum/build-dependencies"><img width="700" alt="image_2002_build_support_forum" src="https://user-images.githubusercontent.com/3519281/74349693-d5183c80-4d71-11ea-9ecf-60baa485eac4.png"></a>
+
+
+
+
+
+
 
 
