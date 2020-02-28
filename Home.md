@@ -14,6 +14,8 @@ Detailed documentation on building NCEPLIBS-external and setting up different pl
 
 At the end of each of the [`doc/README_*.txt`](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/master/doc), information is provided on how to load the libraries on preconfigured platforms or set the required variables on supported platforms.
 
+Note that for preconfigured platforms, the CIME workflow of the ufs-mrweather-app already contains this information and the user does not have to load modules or set environment variables for NCEPLIBS-external or NCEPLIBS.
+
 ***
 
 [See this link for an explanation of which platforms and compilers are supported](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers). This will help to determine if you need to build NCEPLIBS and NCEPLIBS-external or are working on a system that is already pre-configured. On pre-configured platforms, the libraries are already available.
