@@ -10,8 +10,6 @@ There are two categories of libraries that are needed:
 
 ## Documentation and User Support
 
-Detailed documentation on building NCEPLIBS-external and setting up different platforms are in the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/), as well as in the [`doc/README_*.txt`](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/master/doc) files of the repository.
-
 At the end of each of the [`doc/README_*.txt`](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/master/doc), information is provided on how to load the libraries on preconfigured platforms or set the required variables on supported platforms.
 
 Note that for preconfigured platforms, the CIME workflow of the ufs-mrweather-app already contains this information and the user does not have to load modules or set environment variables for NCEPLIBS-external or NCEPLIBS.
@@ -20,7 +18,7 @@ Note that for preconfigured platforms, the CIME workflow of the ufs-mrweather-ap
 
 [See this link for an explanation of which platforms and compilers are supported](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers). This will help to determine if you need to build NCEPLIBS and NCEPLIBS-external or are working on a system that is already pre-configured. On pre-configured platforms, the libraries are already available.
 
-It is a good idea to check the platform- and compiler-specific README files in the doc/ directory of this repository as a first step, to see if your system or one similar to it is included. These files have detailed instructions for building NCEPLIBS-external, NCEPLIBS, _and_ the UFS Weather Model. They may be all the documentation you need. Be sure to use the branch or tag that corresponds to the version of the application or model code that you are using, and define a WORK directory path before you get started.
+Detailed documentation on building NCEPLIBS-external and setting up different platforms are in the top-level [README.md](https://github.com/NOAA-EMC/NCEPLIBS-external/), as well as in the [`doc/README_*.txt`](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/master/doc) files of the repository. It is a good idea to check them as a first step, to see if your system or one similar to it is included. These files have detailed instructions for building NCEPLIBS-external, NCEPLIBS, _and_ the UFS Weather Model. They may be all the documentation you need. Be sure to use the branch or tag that corresponds to the version of the application or model code that you are using, and define a WORK directory path before you get started.
 
 If your platform is not included in the platform- and compiler-specific README files, there is a more generic set of instructions in the README file at the top level of this repository, and at the top level of the NCEPLIBS repository. It may still be a good idea to look at some of the platform- and compiler-specific READMEs as a guide. Again, be sure to use the branch or tag that corresponds to the version of the code that you are using.
 
