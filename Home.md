@@ -15,7 +15,8 @@ There are two categories of libraries that are needed:
 Detailed documentation on building NCEPLIBS-external, NCEPLIBS, _and_ the UFS Weather Model is in the [`doc/README_*.txt`](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/master/doc) files of this repository. It is a good idea to check the [`doc/README_*.txt` files](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/master/doc) as a first step, to see if your system or one similar to it is included. 
 
 * For building NCEPLIBS/NCEPLIBS-external (preconfigured and other platforms), follow the instructions in the files up to building the model. 
-* For building the Weather Model (preconfigured and other platforms), follow the instructions through building the model. * For building the Medium-Range Weather Application (configured platforms), follow the instructions up to building the model. The CIME workflow used in the Application will be able to do the rest. 
+* For building the Weather Model (preconfigured and other platforms), follow the instructions through building the model.
+* For building the Medium-Range Weather Application (configured platforms), follow the instructions up to building the model. The CIME workflow used in the Application will be able to do the rest. 
 * For building the Medium-Range Weather Application (non-preconfigured platforms), follow the instructions in the files up to building the model. Then look in the "How to Build the Model ..." section of these files for how to set the required environment variables using a script called `setenv_nceplibs.(c)sh`. You will need to source this script as shown in the file.
 
 The [`doc/README_*.txt` files](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/master/doc) may be all the documentation you need. Be sure to use the branch or tag that corresponds to the version of the application or model code that you are using, and be sure your WORK directory path is defined before starting.
