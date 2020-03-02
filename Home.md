@@ -14,7 +14,7 @@ There are two categories of libraries that are needed:
 
 Detailed documentation on building NCEPLIBS-external, NCEPLIBS, _and_ the UFS Weather Model is in the [`doc/README_*.txt`](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/master/doc) files of this repository. If you are planning to build the UFS Medium-Range Weather Application, you do not need to follow the instructions in those files for building the Weather Model - the Application will build the model for you. 
 
-It is a good idea to check the [`doc/README_*.txt` files](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/master/doc) as a first step, to see if your system or one similar to it is included. At the end of each of the files, information is provided on how to load the libraries on preconfigured platforms or set the required variables on other platforms (using a script called setenv_nceplibs.(c)sh). 
+It is a good idea to check the [`doc/README_*.txt` files](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/master/doc) as a first step, to see if your system or one similar to it is included. At the end of each of the files, information is provided on how to load the libraries on preconfigured platforms or set the required variables on other platforms, using a script called `setenv_nceplibs.(c)sh`. 
 
 The [`doc/README_*.txt` files](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/master/doc) may be all the documentation you need. Be sure to use the branch or tag that corresponds to the version of the application or model code that you are using, and be sure your WORK directory path is defined before starting.
 
