@@ -1,4 +1,4 @@
 ## Announcements
 
-* The first release of NCEPLIBS and NCEPLIBS-external, tagged v1.0.0, was on March 11, 2020. 
-_Posted 3/11/2020_ 
+* The first community release of NCEPLIBS and NCEPLIBS-external, tagged v1.0.0, was on March 11, 2020. 
+ 
