@@ -16,6 +16,7 @@ Detailed documentation on building NCEPLIBS-external, NCEPLIBS, _and_ the UFS We
 
 - UFS Medium-Range Weather Application release 1.0.0: [ufs-v1.0.0](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/ufs-v1.0.0)
 - UFS Medium-Range Weather Application release 1.1.0: [ufs-v1.1.0](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/ufs-v1.1.0)
+- UFS Short-Range Weather Application release 1.0.0: [ufs-v2.0.0](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/ufs-v2.0.0)
 - Current head of the develop branch: [develop](https://github.com/NOAA-EMC/NCEPLIBS-external/tree/develop)
 
 It is a good idea to check these files as a first step, to see if your system or one similar to it is included. Be sure to use the branch or tag that corresponds to the version of the application or model code that you are using, and be sure your WORK directory path is defined before starting.
